@@ -10,10 +10,10 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Vitor Ladeia Sepulveda
+- Matricula: 914582
+- Proposta de projeto escolhida: Vida e Obra de C.S. Lewis
+- Breve descrição sobre seu projeto: Este site tem como tema o escritor C.S. Lewism apresentando sua biografia, principais obras e sua contribuição para a literatura.
 
 
 ## Print do(s) wireframe(s) criado
