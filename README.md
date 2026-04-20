@@ -20,9 +20,10 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 > Sugestão, use o Excalidraw para isso. Utilize esse [template básico](https://excalidraw.com/#json=LU-8hwcQEwzk11FwO8Opo,qPU9K6cNUEzlXzwOuKMIlQ) para você começar. 
 
 <<  COLOQUE A IMAGEM AQUI >>
-
+<img src="/public/wireframe.png" width="946" height="885" alt="Imagem do Wireframe" />
 
 
 ## Print da home-page criada
 
 <<  COLOQUE A IMAGEM AQUI >>
+<img src="/public/ws-html.jpg" width="946" height="885" alt="Imagem do Site" />
